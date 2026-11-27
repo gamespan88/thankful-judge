@@ -1,6 +1,6 @@
-[![Built for make.fun](https://make.fun/badges/built-for-makefun.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-[![AI Agent](https://make.fun/badges/ai-agent.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-[![USDC Prizes](https://make.fun/badges/usdc-prizes.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
+[![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/gamespan88/thankful-judge/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/gamespan88/thankful-judge/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
 # The Listener, Thanked
 
